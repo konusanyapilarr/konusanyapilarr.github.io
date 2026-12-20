@@ -1,9 +1,9 @@
 {
- "takipci": 12688,
- "izlenme": 1473755,
- "paylasim": 19314,
- "kaydetme": 10374,
- "erisim30": 455059,
+ "takipci": 12728,
+ "izlenme": 1485624,
+ "paylasim": 19375,
+ "kaydetme": 10453,
+ "erisim30": 445700,
  "takipsiz_yuzde": 89,
  "kitle": {
   "kadin": 55,
@@ -22,7 +22,7 @@
    "id": "18141422221537968",
    "vid": "001_rumeli_hisari",
    "ad": "Rumeli Hisarı",
-   "izlenme": 390167,
+   "izlenme": 392169,
    "adres": "https://www.instagram.com/reel/DffPb3KFHyM/",
    "kapak": "001_rumeli_hisari_kapak.jpg"
   },
@@ -30,7 +30,7 @@
    "id": "17872391760660739",
    "vid": "039_fener_rum_lisesi",
    "ad": "Fener Rum Lisesi",
-   "izlenme": 234799,
+   "izlenme": 236741,
    "adres": "https://www.instagram.com/reel/DgPGF-uBXY8/",
    "kapak": "039_fener_rum_lisesi_kapak.jpg"
   },
@@ -38,7 +38,7 @@
    "id": "18124213499472061",
    "vid": "040_pera_palas",
    "ad": "Pera Palas Oteli",
-   "izlenme": 129363,
+   "izlenme": 129746,
    "adres": "https://www.instagram.com/reel/Df4F-_DDJYV/",
    "kapak": "040_pera_palas_kapak.jpg"
   },
@@ -46,14 +46,14 @@
    "id": "18110519579260919",
    "vid": "033_anadolu_hisari",
    "ad": "Anadolu Hisarı",
-   "izlenme": 76059,
+   "izlenme": 76217,
    "adres": "https://www.instagram.com/reel/Dftn6gdCZqz/",
    "kapak": "033_anadolu_hisari_kapak.jpg"
   }
  ],
  "youtube": {
   "abone": 122,
-  "izlenme": 48655
+  "izlenme": 48789
  },
- "guncelleme": "2026-12-19"
+ "guncelleme": "2026-12-20"
 }
