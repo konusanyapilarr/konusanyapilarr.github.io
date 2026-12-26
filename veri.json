@@ -1,12 +1,12 @@
 {
- "takipci": 12998,
- "izlenme": 1696288,
- "paylasim": 19887,
- "kaydetme": 10940,
- "erisim30": 540500,
- "takipsiz_yuzde": 91,
+ "takipci": 13008,
+ "izlenme": 1711826,
+ "paylasim": 19981,
+ "kaydetme": 10990,
+ "erisim30": 491600,
+ "takipsiz_yuzde": 90,
  "kitle": {
-  "kadin": 55,
+  "kadin": 54,
   "yas25_44": 67,
   "sehir1": "İstanbul",
   "sehir1_yuzde": 63,
@@ -22,7 +22,7 @@
    "id": "18141422221537968",
    "vid": "001_rumeli_hisari",
    "ad": "Rumeli Hisarı",
-   "izlenme": 401920,
+   "izlenme": 403875,
    "adres": "https://www.instagram.com/reel/DffPb3KFHyM/",
    "kapak": "001_rumeli_hisari_kapak.jpg"
   },
@@ -30,7 +30,7 @@
    "id": "17872391760660739",
    "vid": "039_fener_rum_lisesi",
    "ad": "Fener Rum Lisesi",
-   "izlenme": 241415,
+   "izlenme": 242030,
    "adres": "https://www.instagram.com/reel/DgPGF-uBXY8/",
    "kapak": "039_fener_rum_lisesi_kapak.jpg"
   },
@@ -38,7 +38,7 @@
    "id": "18160151074488585",
    "vid": "024_mostar_koprusu_k2",
    "ad": "Mostar Köprüsü",
-   "izlenme": 161824,
+   "izlenme": 165487,
    "adres": "https://www.instagram.com/reel/DhSeP3Sx7Di/",
    "kapak": "024_mostar_koprusu_k2_kapak.jpg"
   },
@@ -46,14 +46,14 @@
    "id": "18124213499472061",
    "vid": "040_pera_palas",
    "ad": "Pera Palas Oteli",
-   "izlenme": 131212,
+   "izlenme": 131370,
    "adres": "https://www.instagram.com/reel/Df4F-_DDJYV/",
    "kapak": "040_pera_palas_kapak.jpg"
   }
  ],
  "youtube": {
-  "abone": 133,
-  "izlenme": 53438
+  "abone": 136,
+  "izlenme": 53743
  },
- "guncelleme": "2026-12-25"
+ "guncelleme": "2026-12-26"
 }
